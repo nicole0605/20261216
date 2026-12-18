@@ -10,6 +10,7 @@ title: H5P × p5.js 萬用專案：任何 H5P 題型都能接　作業筆記
 🌐 **作品網站（可直接執行）**：https://nicole0605.github.io/20261216/
 📦 **程式碼壓縮檔下載**：https://nicole0605.github.io/20261216/%E7%B9%B3%E4%BA%A4/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261218/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261218_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
 💻 **GitHub 原始碼**：https://github.com/nicole0605/20261216
+📝 **HackMD 筆記**：https://hackmd.io/@Nicolee/H1yx5PGbXx
 :::
 
 ## 詢問AI_1
@@ -874,7 +875,7 @@ function fitText(s, w) {
 
 ## 作業檢核清單
 
-> 完成 5 / 10 項（打包時間：2026/12/18 16:01:54）
+> 完成 5 / 10 項（打包時間：2026/12/18 16:08:07）
 
 - [x] 有詢問 AI 的筆記紀錄（1 段）
 - [x] 驗收條件全部通過（5 / 5）
